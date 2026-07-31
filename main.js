@@ -2,7 +2,9 @@ const businessInfo = {
   name: "MO's Juice Bar",
   founder: "Morayo Ajayi",
   phone: "+2347018629601",
-  email: "Morayobabayemi@gmail.com",
+  email: "mosjuiceandwellnessbar@gmail.com",
+  instagram: "https://www.instagram.com/mojuice_bar?igsh=ZnF2cnAyOHk3M3dq&utm_source=qr",
+  facebook: "https://www.facebook.com/share/1EWm7jnSxo/",
   location: "Lagos Mainland, Lagos",
   whatsappMessage: "Hello! 👋 I’m interested in your fresh juices and would like to place an order. Please tell me more about your available blends and prices. 😊",
 };
